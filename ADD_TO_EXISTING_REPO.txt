@@ -1,0 +1,19 @@
+TOURSYNC / TMS EMPTY FOLDER SCAFFOLD
+
+This archive contains folders only. Each folder has a .gitkeep placeholder so Git can track it.
+No existing application source files are included, replaced, or modified.
+
+HOW TO USE
+1. Extract this ZIP into the ROOT of your existing tms-web project folder.
+2. Choose "merge" if your file manager asks about folders with the same names.
+3. Keep your existing files such as package.json, src/app/page.js, controllers, models,
+   services, and the current SOS component/data files.
+4. Review the new docs/, tests/, postman/, assets folders and the additional SOS API folders.
+5. Run `git status` and inspect the changes before committing.
+
+IMPORTANT
+- The scaffold follows the Next.js / React / MongoDB / Mongoose project in tms-web.zip.
+- It does not add Flask, SQLite, or replacement app code.
+- Do not upload .env.local, API keys, passwords, or private database credentials.
+- Folders marked for future API routes or feature services are empty placeholders;
+  implement them when you are ready.
